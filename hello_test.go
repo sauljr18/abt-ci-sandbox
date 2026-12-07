@@ -17,7 +17,7 @@ func TestRunHello(t *testing.T) {
 			name:       "sem opcoes",
 			args:       []string{"hello"},
 			wantCode:   0,
-			wantStdout: "Olá, mundo!\n",
+			wantStdout: "Ola, mundo QUEBRADO!\n",
 		},
 		{
 			name:       "com --name",
